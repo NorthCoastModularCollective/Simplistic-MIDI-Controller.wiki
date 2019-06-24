@@ -1,6 +1,7 @@
 The following are the MIDI cc numbers for each control on the face of the Simplistic MIDI Controller. 
 
 Volume = 10
+
 Random Pan = 11
 Sample Length = 12
 Loop length = 13
